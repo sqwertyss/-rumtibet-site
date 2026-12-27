@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,200..800;1,200..800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="logo">
+            <img class="header-logo" src="img/Group%2019%202.png" alt="logo">
+        </div>
+        <div class="menu">
+            <ul class="list">
+                <li class="mein-list">
+                    <p class="name">Главная</p>
+                </li>
+                <li class="mein-list">
+                    <p class="name">Про гида</p>
+                </li>
+                <li class="mein-list">
+                    <p class="name">Программа тура</p>
+                </li>
+                <li class="mein-list">
+                    <p class="name">Стоимость</p>
+                </li>
+                <li class="mein-list">
+                    <p class="name">Блог</p>
+                </li>
+                <li class="mein-list">
+                    <p class="name">Контакты</p>
+                </li>
+            </ul>
+        </div>
+        <button class="header-btn">Консультация</button>
+    </div>
+</header>
+<main>
+    <div class="container">
+        <section class="section-1">
+            <h1 class="title">Насладись прогулкой в горах <br>
+                с командой единомышленников</h1>
+            <div class="net-window">
+                <form class="net-window-form">
+                    <div class="net-window__field">
+                        <select class="net-window__control">
+                            <option value="" disabled selected hidden>Локация для тура</option>
+                            <option value="altai">Алтай</option>
+                            <option value="kavkaz">Кавказ</option>
+                            <option value="kamchatka">Камчатка</option>
+                        </select>
+                        <label class="window-name">выберите из списка</label>
+                    </div>
+
+                    <div class="net-window__field">
+                        <input
+                                type="text"
+                                class="net-window__control"
+                                placeholder="Дата похода"
+                                onfocus="this.type='date'; this.min='2026-12-24'; this.max='2027-12-31';"
+                                onblur="if(!this.value) this.type='text';"
+                        >
+
+                        <label class="window-name">укажите диапазон</label>
+                    </div>
+
+                    <div class="net-window__field">
+                        <select class="net-window__control">
+                            <option value="" disabled selected hidden>Участники</option>
+                            <option value="4">4 человека</option>
+                            <option value="5">5 человек</option>
+                            <option value="6+">6 и более</option>
+                        </select>
+                        <label class="window-name" >минимум 4 человека</label>
+                    </div>
+
+                    <button type="submit" class="net-window__btn">Найти программу</button>
+                </form>
+            </div>
+        </section>
+    </div>
+    <section class="section-2">
+        <div class="containers">
+            <div class="gallery-collage">
+                <img class="gallery-collage__back" src="./img/Rectangle%205.png" alt="Горы в облаках">
+                <img class="gallery-collage__front" src="./img/Rectangle%204.png" alt="Домик в горах">
+            </div>
+            <div class="title-second">
+                <p class="info-poxod">о нашем походе</p>
+                <h2 class="study-world">Исследуйте все горные массивы мира вместе с нами</h2>
+                <p class="info-img">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum, "consectetur"и занялся его поисками в классической латинской литературе.</p>
+                <button class="programm-btn">Программа тура</button>
+            </div>
+        </div>
+    </section>
+    <section class="section-3">
+        <div class="container">
+            <div class="predlog-title">
+                <p class="predlog">наше предложение</p>
+                <h2 class="info-predlog">Лучшие программы для тебя</h2>
+                <p class="info">Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа.</p>
+                <div class="predlog__img__info">
+                    <ul class="predlog__list">
+                        <li class="predlog__item">
+                            <img class="item-img" src="./img/Group%2016.png" alt="">
+                            <div class="ite__info">
+                            <h2 class="item-title">Опытный гид</h2>
+                            <p class="item-info">Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+                            </div>
+                        </li>
+                        <li class="predlog__item">
+                            <img class="item-img" src="./img/Group%2017.png" alt="">
+                            <div class="ite__info">
+                                <h2 class="item-title">Безопасный поход</h2>
+                                <p class="item-info">Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+                            </div>
+                        </li>
+                        <li class="predlog__item">
+                            <img class="item-img" src="./img/Group%2018.png" alt="">
+                            <div class="ite__info">
+                                <h2 class="item-title">Лояльные цены</h2>
+                                <p class="item-info">Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <button class="programm-price">Стоимость программ</button>
+            </div>
+            <div class="img">
+                <img class="item-im" src="./img/Rectangle%208.png" alt="">
+                <img class="item-im" src="./img/Rectangle%209.png" alt="">
+                <img class="item-im" src="./img/Rectangle%2010.png" alt="">
+                <img class="item-im" src="./img/Rectangle%2011.png" alt="">
+            </div>
+        </div>
+    </section>
+    <section class="section-4">
+        <div class="container">
+            <div class="text-4">
+                <p class="uptitle">по версии отдыхающих</p>
+                <h2 class="title-4">Популярные направления</h2>
+            </div>
+            <div class="opisanie">
+                <ul class="tour-list">
+                    <li class="img__item-4">
+                        <img class="img-4" src="img/фоновое%20изображение%20(1).png" alt="">
+                        <div class="img__info-4">
+                            <div class="e4__info">
+                                <h2 class="item-title__4">Озеро возле гор</h2>
+                                <p class="tour-description">романтическое приключение</p>
+                            </div>
+                            <div class="price-card">
+                                <p class="price">480$</p>
+                            </div>
+                        </div>
+                        <div class="rating__info">
+                            <p class="rating">⭐4.9</p>
+                        </div>
+                    </li>
+                    <li class="img__item-4">
+                        <img class="img-4" src="img/фоновое%20изображение%20(2).png" alt="">
+                        <div class="img__info-4">
+                            <div class="e4__info">
+                                <h2 class="item-title__4">Ночь в горах</h2>
+                                <p class="tour-description">в компании друзей</p>
+                            </div>
+                            <div class="price-card">
+                                <p class="price">500$</p>
+                            </div>
+                        </div>
+                        <div class="rating__info">
+                            <p class="rating">⭐4.5</p>
+                        </div>
+                    </li>
+                    <li class="img__item-4">
+                        <img class="img-4" src="img/фоновое%20изображение%20(3).png" alt="">
+                        <div class="img__info-4">
+                            <div class="e4__info">
+                                <h2 class="item-title__4">Йога в горах</h2>
+                                <p class="tour-description">для тех, кто забоится о себе</p>
+                            </div>
+                            <div class="price-card">
+                                <p class="price">230$</p>
+                            </div>
+                        </div>
+                        <div class="rating__info">
+                            <p class="rating">⭐5.0</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="btn-rating">
+                <button class="destination-rating">Рейтинг направлений</button>
+            </div>
+        </div>
+    </section>
+    <section class="section-5">
+        <div class="container">
+            <div class="text-5">
+                <p class="uptitle-5">делимся впечатлениями</p>
+                <h2 class="title-5">Блог о путешествиях</h2>
+            </div>
+            <div class="info-card">
+                <ul class="news-list">
+                    <li class="item-card">
+                        <img class="article-img" src="./img/Rectangle%2019.png">
+                        <div class="article__title">
+                            <h2 class="title-qwest">Красивая Италя, какая она в реальности?</h2>
+                            <p class="description-article">Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+                            <p class="date-article">01/04/2023</p>
+                        </div>
+                    </li>
+                    <li class="item-card">
+                        <img class="article-img" src="./img/Rectangle%2019%20(1).png">
+                        <div class="article__title">
+                            <h2 class="title-qwest">Как подготовиться к путешествию? </h2>
+                            <p class="description-article">Для современного мира базовый вектор развития предполагает.</p>
+                            <p class="date-article">01/04/2023</p>
+                        </div>
+                    </li>
+                    <li class="item-card">
+                        <img class="article-img" src="./img/Rectangle%2019%20(2).png">
+                        <div class="article__title">
+                            <h2 class="title-qwest">Долой сомнения! Весь мир открыт для вас!</h2>
+                            <p class="description-article">Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации ... независимые способы реализации соответствующих усло...</p>
+                            <p class="date-article">01/04/2023</p>
+                        </div>
+                    </li>
+                    <li class="item-card">
+                        <img class="article-img" src="./img/Rectangle%2019%20(3).png">
+                        <div class="article__title">
+                            <h2 class="title-qwest">Индия ... летим?</h2>
+                            <p class="description-article">Для современного мира базовый.</p>
+                            <p class="date-article">01/04/2023</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="btn-article">
+                <button class="other-article">Другие материалы</button>
+            </div>
+        </div>
+    </section>
+    <section class="section-6">
+            <div class="text-6">
+                <p class="uptitle-6">фото-отчет</p>
+                <h2 class="title-6">Делимся впечатлениями</h2>
+            </div>
+            <div class="pinterest-img">
+                <img class="img-pint" src="./img/Rectangle%2020.png" alt="">
+                <img class="img-pin" src="./img/Rectangle%2021.png" alt="">
+                <img class="img-pin" src="./img/Rectangle%2022.png" alt="">
+                <img class="img-pin" src="./img/Rectangle%2024.png" alt="">
+                <img class="img-pint" src="./img/Rectangle%2023.png" alt="">
+                <img class="img-pin" src="./img/Rectangle%2025.png" alt="">
+            </div>
+
+            <div class="btn-pinterest">
+                <button class="btn-pin">Наш pinterest</button>
+            </div>
+    </section>
+</main>
+<footer class="footer">
+    <div class="container">
+        <!-- Карточка подписки на рассылку -->
+        <div class="container-7">
+            <div class="text-7">
+                <p class="uptitle-7">актуально</p>
+                <h2 class="title-7">Получайте полезные рассылки о путешествиях</h2>
+            </div>
+
+            <form class="form-footer">
+                <div class="form-footer__row">
+                    <div class="form-footer__field">
+                        <label for="email-input" class="form-footer__label">Введите e-mail адрес</label>
+                        <input id="email-input" type="email" class="footer-input" placeholder="name@domain.com" required>
+                    </div>
+                    <button type="submit" class="input-button">Подписаться на новости</button>
+                </div>
+                <p class="form-footer__note">
+                    подписываясь на новости, вы автоматически соглашаетесь с
+                    <a href="#">условиями обработки персональных данных</a> и
+                    <a href="#">правилами рекламных рассылок</a>
+                </p>
+            </form>
+        </div>
+
+        <!-- Три колонки с информацией и ссылками -->
+        <div class="rtyui">
+            <div class="info-section">
+                <h2 class="footer-heading">Компания «РумТибет»</h2>
+                <p class="info-section__text">
+                    Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Hampden-Sydney.
+                </p>
+                <div class="social-media">
+                    <a href="mailto:info@domain.com" class="link">info@domain.com</a>
+                    <a href="tel:+71234567890" class="link">+7 (123) 456-78-90</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#" aria-label="Telegram">TG</a>
+                    <a href="#" aria-label="VK">VK</a>
+                    <a href="#" aria-label="Pinterest">P</a>
+                    <a href="#" aria-label="Skype">S</a>
+                </div>
+            </div>
+
+            <div class="services-section">
+                <h2 class="footer-heading">Наши услуги</h2>
+                <ul class="services-list">
+                    <li class="services-item"><a href="#" class="services-link">Прогулки в горы летом</a></li>
+                    <li class="services-item"><a href="#" class="services-link">Зимние походы в горы</a></li>
+                    <li class="services-item"><a href="#" class="services-link">Посещение храмов в горах</a></li>
+                    <li class="services-item"><a href="#" class="services-link">Экстремальные виды туризма</a></li>
+                    <li class="services-item"><a href="#" class="services-link">Походы в джунглях Амазонии <span class="badge-new">new</span></a></li>
+                    <li class="services-item"><a href="#" class="services-link">Поездка в Африку</a></li>
+                </ul>
+            </div>
+
+            <div class="important-section">
+                <h2 class="footer-heading">Важно для путешествий</h2>
+                <ul class="important-list">
+                    <li class="important-item"><a href="#" class="important-link">Как собрать в долгий поход?</a></li>
+                    <li class="important-item"><a href="#" class="important-link">Жизненно важные предметы для похода</a></li>
+                    <li class="important-item"><a href="#" class="important-link">Медицинская страховка, гарантии безопасности</a></li>
+                    <li class="important-item"><a href="#" class="important-link">Если вы врач - загляните сюда</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Нижняя полоса подвала -->
+    <div class="footer-bottom">
+        <div class="container footer-bottom__inner">
+            <p class="footer-bottom__copy">ИП Константинопольский К.К., 2023</p>
+            <a href="#" class="footer-bottom__policy">Политика обработки персональных данных</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
